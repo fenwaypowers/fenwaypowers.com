@@ -1,5 +1,5 @@
 +++
-title = "List of Fenway's Blogs"
+title = "Fenway's Blogs"
 sort_by = "date"
 template = "blog.html"
 page_template = "page.html"
