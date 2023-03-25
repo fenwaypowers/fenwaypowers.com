@@ -3,20 +3,23 @@
 
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {% if page.title %}
   <title>{{ page.title }}</title>
+  {% elif section.title %}
+  <title>{{ section.title }}</title>
   {% else %}
-  <title>Welcome to Fenway's Site</title>
+  <title>Fenway Powers</title>
   {% endif %}
   <link href="/css/style.css" rel="stylesheet"/>
 </head>
 
 <body>
+  <div class="container">
   <nav>
-    <a href="/">Home</a>>
-    <a href="/about">About Me</a>>
-    <a href="/blog">Blog</a>>
-    <a href="/contact">Contact</a>>
+    <a href="/">Home</a> |
+    <a href="/blog">Blog</a> |
+    <a href="/contact">Contact</a>
   </nav>
   <hr>
   <section class="section">
@@ -25,6 +28,7 @@
     </div>
   </section>
   <hr>
-  <footer>&copy Fenway Powers Copyright 2022-2023</footer>
+  <footer>&copy Copyright 2022-2023 Fenway Powers</footer>
+  </div>
 </body>
 </html>
