@@ -4,7 +4,7 @@ date = 2023-03-25
 +++
 
 <center>
-<iframe style="border: 0; width: 450px; height: 570px; text-align:center;" src="https://bandcamp.com/EmbeddedPlayer/album=900560084/size=large/bgcol=181a1b/linkcol=056cc4/tracklist=false/transparent=true/" seamless><a href="https://fpowers.bandcamp.com/album/land-music">Land Music by Fenway Powers</a></iframe>
+<iframe style="border: 0; text-align:center;" src="https://bandcamp.com/EmbeddedPlayer/album=900560084/size=large/bgcol=181a1b/linkcol=056cc4/tracklist=false/transparent=true/" class="bandcamp-embed" seamless><a href="https://fpowers.bandcamp.com/album/land-music">Land Music by Fenway Powers</a></iframe>
 </center>
 
 ## <div align="center"><b>Direct Download Links Also Available Here:</a></div>

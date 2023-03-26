@@ -15,7 +15,6 @@ body,
 input,
 textarea,
 select,
-button,
 dialog {
     background-color: #181a1b;
 }
@@ -25,10 +24,6 @@ body,
 input,
 textarea,
 select,
-button {
-    border-color: #736b5e;
-    color: #e8e6e3;
-}
 
 a {
     color: #3391ff;
@@ -122,7 +117,20 @@ body {
     -moz-border-radius: 10%;
 }
 
-.button {
+.roundedsquarephoto {
+    width: 225px;
+    height: 225px;
+    border-radius: 10%;
+    -webkit-border-radius: 10%;
+    -moz-border-radius: 10%;   
+}
+
+.bandcamp-embed {
+    width: 350px;
+    height: 468px;
+}
+
+.button2 {
     background-color: rgb(23, 25, 26);
     color: #fff;
     border: 1px solid rgb(46, 46, 46);
@@ -133,9 +141,19 @@ body {
     text-decoration: none;
 }
 
-.button:hover {
+.button2:hover {
     background-color: rgb(116, 116, 116);
     color: #fff;
+}
+
+@media (max-width: 768px) {
+    .roundedsquarephoto {
+        width: 150px;
+        height: 150px;
+        border-radius: 10%;
+        -webkit-border-radius: 10%;
+        -moz-border-radius: 10%;
+    }
 }
 
 a {
