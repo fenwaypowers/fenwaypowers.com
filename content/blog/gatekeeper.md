@@ -1,9 +1,9 @@
 +++
 title = "Project GateKeeper - How I Programmed a Door"
-date = 2023-10-28
+date = 2023-02-20
 +++
 
-I know that the title doesn't make this blog sound very exciting, but trust me: it's pretty neat! As of writing this post, I am now one of two co-presidents of the Computer Interest Floor (CIF) at the University of Rochester. CIF is a special interest housing organization for students that have interests in computers, programming, engineering, digital media, video games, and more!
+I know that the title doesn't make this blog sound very exciting, but trust me: it's pretty neat! Back when I was working on this project, I was one of two co-presidents of the Computer Interest Floor (CIF) at the University of Rochester. CIF is a special interest housing organization for students that have interests in computers, programming, engineering, digital media, video games, and more!
 
 CIF has a computer lab which floor members and other lab members can access by swiping their student ID cards at the entrance. However, in the beginning of the Fall 2023 semester, the system stopped working. The system was quite old and there was evidence that parts of it had broken in the past, with only temporary fixes being applied as opposed to permanent ones.
 
