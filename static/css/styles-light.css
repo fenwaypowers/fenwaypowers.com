@@ -23,31 +23,7 @@ table {
 ::placeholder {
     color: #596064;
 }
-input:-webkit-autofill,
-textarea:-webkit-autofill,
-select:-webkit-autofill {
-    background-color: #5a6107 !important;
-    color: #e8e6e3 !important;
-}
-::-webkit-scrollbar {
-    background-color: #232527;
-    color: #a39b8f;
-}
-::-webkit-scrollbar-thumb {
-    background-color: #535a5e;
-}
-::-webkit-scrollbar-thumb:hover {
-    background-color: #6c7579;
-}
-::-webkit-scrollbar-thumb:active {
-    background-color: #a39b8f;
-}
-::-webkit-scrollbar-corner {
-    background-color: #181a1b;
-}
-* {
-    scrollbar-color: #535a5e #232527;
-}
+
 ::selection {
     background-color: #638cbf !important;
     color: #181a1b !important;
@@ -55,11 +31,6 @@ select:-webkit-autofill {
 ::-moz-selection {
     background-color: #638cbf !important;
     color: #181a1b !important;
-}
-
-/* Invert Style */
-.jfk-bubble.gtx-bubble, .captcheck_answer_label > input + img, span#closed_text > img[src^="https://www.gstatic.com/images/branding/googlelogo"], span[data-href^="https://www.hcaptcha.com/"] > #icon, #bit-notification-bar-iframe, ::-webkit-calendar-picker-indicator {
-    filter: null !important;
 }
 
 /* Variables Style */
