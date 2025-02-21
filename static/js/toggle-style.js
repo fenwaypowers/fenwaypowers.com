@@ -1,18 +1,19 @@
-const toggleButton = document.getElementById("theme-toggle");
+const toggleSwitch = document.getElementById("theme-toggle");
 const root = document.documentElement;
 
-// Check if the user has a saved preference
+// Check localStorage for saved theme
 if (localStorage.getItem("theme") === "dark") {
     root.classList.add("dark-mode");
+    toggleSwitch.checked = true; // Ensure switch is in correct position
 }
 
 // Toggle function
-toggleButton.addEventListener("click", () => {
-    if (root.classList.contains("dark-mode")) {
-        root.classList.remove("dark-mode");
-        localStorage.setItem("theme", "light");
-    } else {
+toggleSwitch.addEventListener("change", () => {
+    if (toggleSwitch.checked) {
         root.classList.add("dark-mode");
         localStorage.setItem("theme", "dark");
+    } else {
+        root.classList.remove("dark-mode");
+        localStorage.setItem("theme", "light");
     }
 });
