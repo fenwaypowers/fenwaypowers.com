@@ -45,42 +45,6 @@ a {
 a:hover {
     text-decoration: underline;
 }
-table {
-    border-color: rgb(168, 160, 149);
-}
-::placeholder {
-    color: rgb(88, 96, 99);
-}
-input:autofill,
-textarea:autofill,
-select:autofill {
-    background-color: rgb(207, 203, 197) !important;
-    color: rgb(43, 47, 49) !important;
-}
-::-webkit-scrollbar {
-    background-color: rgb(207, 203, 197);
-    color: rgb(94, 102, 106);
-}
-::-webkit-scrollbar-thumb {
-    background-color: rgb(179, 173, 163);
-}
-::-webkit-scrollbar-corner {
-    background-color: rgb(214, 210, 205);
-}
-::selection {
-    background-color: rgb(130, 159, 193) !important;
-    color: rgb(43, 47, 49) !important;
-}
-::selection {
-    background-color: rgb(130, 159, 193) !important;
-    color: rgb(43, 47, 49) !important;
-}
-:root {
-    --darkreader-bg--darkreader-neutral-background: #d9d6d1;
-    --darkreader-text--darkreader-neutral-text: #393d40;
-    --darkreader-selection-background: #004daa;
-    --darkreader-selection-text: #e8e6e3;
-}
 nav {
     color:rgb(56, 61, 63)
 }
