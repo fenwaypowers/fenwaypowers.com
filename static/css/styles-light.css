@@ -33,7 +33,7 @@ a[tabindex]:focus {
 }
 
 /* Buttons */
-.button2 {
+.button {
     background-color: #e8e6e3;
     color: #000000;
     border: 1px solid rgb(160, 160, 160);
@@ -44,7 +44,7 @@ a[tabindex]:focus {
     text-decoration: none;
 }
 
-.button2:hover {
+.button:hover {
     background-color: rgb(116, 116, 116);
 }
 
