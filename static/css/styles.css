@@ -105,8 +105,12 @@ a[tabindex]:focus {
 .switch {
     position: relative;
     display: inline-block;
-    width: 40px;
-    height: 20px;
+    width: 50px;
+    height: 24px;
+    background-color: var(--border-color);
+    /* Default background */
+    border: 2px solid var(--border-color);
+    cursor: pointer;
 }
 
 /* Hide Default Checkbox */
@@ -116,29 +120,23 @@ a[tabindex]:focus {
     height: 0;
 }
 
-/* Slider (Rectangular Button) */
-.slider {
-    position: absolute;
-    cursor: pointer;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: var(--border-color);
-    /* Default background */
-    border: 2px solid var(--border-color);
-}
-
-/* Light Mode (Switch Button) */
+/* Toggle Knob (Clickable Square) */
 .slider::before {
     content: "";
     position: absolute;
-    width: 100%;
-    height: 100%;
+    width: 18px;
+    /* Size of the square */
+    height: 18px;
+    top: 2px;
+    left: 2px;
+    /* Default position in light mode */
     background-color: var(--button-bg);
+    border: 1px solid var(--border-color);
 }
 
-/* Dark Mode (Switch Button) */
+/* Dark Mode: Move the Knob */
 .dark-mode .slider::before {
+    left: 28px;
+    /* Instantly moves to right in dark mode */
     background-color: var(--container-bg);
 }
