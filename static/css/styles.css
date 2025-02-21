@@ -105,8 +105,8 @@ a[tabindex]:focus {
 .switch {
     position: relative;
     display: inline-block;
-    width: 50px;
-    height: 26px;
+    width: 40px;
+    height: 20px;
 }
 
 /* Hide Default Checkbox */
@@ -116,7 +116,7 @@ a[tabindex]:focus {
     height: 0;
 }
 
-/* Slider (Switch Design) */
+/* Slider (Rectangular Button) */
 .slider {
     position: absolute;
     cursor: pointer;
@@ -124,37 +124,21 @@ a[tabindex]:focus {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: rgb(160, 160, 160);
-    /* Light mode default */
-    transition: 0.4s;
-    border-radius: 34px;
+    background-color: var(--border-color);
+    /* Default background */
+    border: 2px solid var(--border-color);
 }
 
-/* The "knob" inside the slider */
-.slider:before {
-    position: absolute;
+/* Light Mode (Switch Button) */
+.slider::before {
     content: "";
-    height: 18px;
-    width: 18px;
-    left: 4px;
-    bottom: 4px;
-    background-color: white;
-    transition: 0.4s;
-    border-radius: 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--button-bg);
 }
 
-/* When Checkbox is Checked (Dark Mode) */
-input:checked+.slider {
-    background-color: rgb(100, 150, 250);
-    /* Dark mode accent */
-}
-
-/* Move the Knob When Active */
-input:checked+.slider:before {
-    transform: translateX(24px);
-}
-
-/* Rounded Switch Style */
-.slider.round {
-    border-radius: 34px;
+/* Dark Mode (Switch Button) */
+.dark-mode .slider::before {
+    background-color: var(--container-bg);
 }
