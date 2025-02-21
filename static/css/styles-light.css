@@ -20,26 +20,6 @@ a {
 table {
     border-color: #788287;
 }
-::placeholder {
-    color: #596064;
-}
-
-::selection {
-    background-color: #638cbf !important;
-    color: #181a1b !important;
-}
-::-moz-selection {
-    background-color: #638cbf !important;
-    color: #181a1b !important;
-}
-
-/* Variables Style */
-:root {
-   --darkreader-neutral-background: #d6d2cd;
-   --darkreader-neutral-text: #2b2f31;
-   --darkreader-selection-background: #638cbf;
-   --darkreader-selection-text: #181a1b;
-}
 
 /* Modified CSS */
 html {
