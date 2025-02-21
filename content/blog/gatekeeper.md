@@ -10,7 +10,7 @@ CIF has a computer lab which floor members and other lab members can access by s
 <div style="display: flex; justify-content: center;">
 	<div style="display: flex; flex-direction: column; align-items: center;">
     	<p>Original Card Reader System</p>
-    	<img src="/IMG_1872.jpg" alt="Original Card Reader System" class="mediumroundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
+    	<img src="../../media/IMG_1872.jpg" alt="Original Card Reader System" class="mediumroundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
 	</div>
 </div>
 
@@ -39,7 +39,7 @@ The "strike" (the thing that actually unlocks the door) requires 12V to activate
 
 <div style="display: flex; justify-content: center;">
 	<div style="display: flex; flex-direction: column; align-items: center;">
-    	<img src="/arduino_diagram.png" alt="Circuit Diagram" style="margin-right: 10px; margin-left: 0px;">
+    	<img src="../../media/arduino_diagram.png" alt="Circuit Diagram" style="margin-right: 10px; margin-left: 0px;">
 	</div>
 </div>
 
@@ -49,7 +49,7 @@ The "strike" (the thing that actually unlocks the door) requires 12V to activate
 	<div style="display: flex; flex-direction: column; align-items: center;">
     <p>And here's a video of the very first prototype working!</p>
 	<video width="" height="320" controls>
-    	<source src="/IMG_1932.mp4" type="video/mp4" alt="Video of the first prototype">
+    	<source src="../../media/IMG_1932.mp4" type="video/mp4" alt="Video of the first prototype">
 	</video>
 	</div>
 </div>
@@ -59,7 +59,7 @@ The "strike" (the thing that actually unlocks the door) requires 12V to activate
 <div style="display: flex; justify-content: center;">
 	<div style="display: flex; flex-direction: column; align-items: center;">
     	<p>Image of the first prototype</p>
-    	<img src="/IMG_1934.jpg" alt="Image of the first prototype" class="mediumroundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
+    	<img src="../../media/IMG_1934.jpg" alt="Image of the first prototype" class="mediumroundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
 	</div>
 </div>
 
@@ -67,7 +67,7 @@ After this success, Jack implemented the code for using the Raspberry Pi's GPIO 
 
 <div style="display: flex; justify-content: center;">
 	<div style="display: flex; flex-direction: column; align-items: center;">
-    	<img src="/IMG_1940.jpg" alt="Image of the second prototype" class="mediumroundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
+    	<img src="../../media/IMG_1940.jpg" alt="Image of the second prototype" class="mediumroundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
 	</div>
 </div>
 

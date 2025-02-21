@@ -20,11 +20,11 @@ You will need a null modem cable to connect to your terminal. You will also need
 <div style="display: flex; justify-content: center;">
     <div style="display: flex; flex-direction: column; align-items: center;">
         <p>Null Modem Cable</p>
-        <img src="/31604245.jpg" alt="nullmodemcable" class="roundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
+        <img src="../../media/31604245.jpg" alt="nullmodemcable" class="roundedsquarephoto" style="margin-right: 10px; margin-left: 0px;">
     </div>
     <div style="display: flex; flex-direction: column; align-items: center;">
         <p>Serial to USB</p>
-        <img src="/41DRc0ZPvL.jpg" alt="serialtousb" class="roundedsquarephoto" style="margin-right: 0px; margin-left: 10px;">
+        <img src="../../media/41DRc0ZPvL.jpg" alt="serialtousb" class="roundedsquarephoto" style="margin-right: 0px; margin-left: 10px;">
     </div>
 </div>
 
