@@ -19,17 +19,22 @@
 <body>
   <div class="container">
 <nav>
-  <div>
-  <a href="/">Home</a> |
-  <a href="/blog">Blog</a> |
-  <a href="/contact">Contact</a> |
-  <label class="switch">
-    <input type="checkbox" id="theme-toggle">
-    <span class="slider round"></span>
-  </label>
-
-  </div>
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+        <div>
+            <a href="/">Home</a> |
+            <a href="/blog">Blog</a> |
+            <a href="/contact">Contact</a>
+        </div>
+        <div style="display: flex; align-items: center;">
+            <span style="margin-right: 8px;">Light/Dark Mode Toggle</span>
+            <label class="switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
 </nav>
+
 
   <hr>
   <section class="section">
