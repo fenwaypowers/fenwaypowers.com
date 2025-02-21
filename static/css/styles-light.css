@@ -42,6 +42,9 @@ select,
 a {
     color: rgb(43, 102, 171);
 }
+a:hover {
+    text-decoration: underline;
+}
 table {
     border-color: rgb(168, 160, 149);
 }
