@@ -71,9 +71,3 @@ a[tabindex]:focus {
         height: 150px;
     }
 }
-
-/* Embeds */
-.bandcamp-embed {
-    width: 350px;
-    height: 468px;
-}
