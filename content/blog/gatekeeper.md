@@ -71,7 +71,7 @@ After this success, Jack implemented the code for using the Raspberry Pi's GPIO 
 	</div>
 </div>
 
-Of course, this is still **just** a working prototype, and we are continuing our efforts to create a permanent fixture that covers up the hole in the wall, has the connections soldered, and also locks the Raspberry Pi so no malicious actors can access it. Check back later for more progress on this developing project!
+Of course, this is still **just** a working prototype, and efforts are being continued to create a permanent fixture that covers up the hole in the wall, has the connections soldered, and also locks the Raspberry Pi so no malicious actors can access it.
 
 ## Credits
 
