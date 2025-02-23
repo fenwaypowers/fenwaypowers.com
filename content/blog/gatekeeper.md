@@ -1,6 +1,6 @@
 +++
 title = "Project GateKeeper - How I Programmed a Door"
-date = 2023-02-20
+date = 2025-02-20
 +++
 
 I know that the title doesn't make this blog sound very exciting, but trust me: it's pretty neat! Back when I was working on this project, I was one of two co-presidents of the Computer Interest Floor (CIF) at the University of Rochester. CIF is a special interest housing organization for students that have interests in computers, programming, engineering, digital media, video games, and more!
