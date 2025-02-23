@@ -7,7 +7,6 @@ if (localStorage.getItem("theme") === "dark") {
     toggleSwitch.checked = true;
 }
 
-// Toggle function (no animation)
 toggleSwitch.addEventListener("change", () => {
     if (toggleSwitch.checked) {
         root.classList.add("dark-mode");
