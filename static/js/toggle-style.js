@@ -1,5 +1,5 @@
-const toggleSwitch = document.getElementById("theme-toggle");
-const root = document.documentElement;
+var toggleSwitch = document.getElementById("theme-toggle");
+var root = document.documentElement;
 
 // Check localStorage for saved theme
 if (localStorage.getItem("theme") === "dark") {
@@ -7,7 +7,7 @@ if (localStorage.getItem("theme") === "dark") {
     toggleSwitch.checked = true;
 }
 
-toggleSwitch.addEventListener("change", () => {
+toggleSwitch.addEventListener("change", function () {
     if (toggleSwitch.checked) {
         root.classList.add("dark-mode");
         localStorage.setItem("theme", "dark");
