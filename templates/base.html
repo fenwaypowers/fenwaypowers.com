@@ -12,7 +12,8 @@
   <title>Fenway Powers</title>
   {% endif %}
 
-  <link href="/css/styles.css" rel="stylesheet"/>
+  <link href="{{ get_url(path="css/styles.css") }}" rel="stylesheet"/>
+
 
 </head>
 
@@ -22,8 +23,8 @@
     <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
         <div>
             <a href="/">Home</a> |
-            <a href="/blog">Blog</a> |
-            <a href="/contact">Contact</a>
+            <a href="{{ get_url(path=" blog") }}">Blog</a> |
+            <a href="{{ get_url(path=" contact") }}">Contact</a>
         </div>
         <div style="display: flex; align-items: center;">
             <span style="margin-right: 8px;">Light/Dark Mode Toggle</span>
@@ -50,6 +51,7 @@
   </footer>
   </div>
   <script src="{{ get_url(path="js/toggle-style.js", trailing_slash=false) }}" defer></script>
+
 
 </body>
 </html>
