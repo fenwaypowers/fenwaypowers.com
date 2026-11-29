@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  {% if page.title %}
+  {% if page is defined and page.title %}
   <title>{{ page.title }}</title>
-  {% elif section.title %}
+  {% elif section is defined and section.title %}
   <title>{{ section.title }}</title>
   {% else %}
   <title>Fenway Powers</title>
